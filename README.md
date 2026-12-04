@@ -1,22 +1,24 @@
 # Hi, I'm Aditya 👋
 
-### B.Tech CSE Student | Aspiring Software Developer
+### B.Tech CSE Student | Aspiring Full-Stack Software Developer
 
-🎓 B.Tech in Computer Science & Engineering  
-💻 C++ • Java • Python • MySQL  
-🌐 Learning Web Development  
-🧩 Practicing Data Structures & Algorithms  
-🚀 Building practical projects and improving every day
+🎓 B.Tech in Computer Science & Engineering (Greater Noida, India)  
+💻 **Languages & DB:** C++ • Java • Python • MySQL  
+🌐 **Web Stack:** HTML5 • CSS3 • Git & GitHub *(Learning: JavaScript, TypeScript, React, Node.js, Next.js)*  
+🧩 **DSA:** Solved 100+ problems on LeetCode & GeeksforGeeks  
 
-### 📊 Coding
+---
 
-- Solved 100+ problems on LeetCode & GeeksforGeeks
-- Currently focusing on DSA and Web Development
+### 🚀 Featured Projects
 
-### 🎯 Goal
+| Project | Tech Stack | Links |
+|---|---|---|
+| **Developer Portfolio** | HTML5, CSS3 (Flexbox, Grid, Responsive UI) | [Code](https://github.com/Aditya962906/developer-portfolio) • [Live Demo](https://aditya962906.github.io/developer-portfolio/) |
+| **DSA & LeetCode Practice** | C++, Java, Python, JavaScript | [Repository](https://github.com/Aditya962906/dsa-leetcode-practice) |
 
-To become a strong Software Developer and build useful real-world applications.
+---
 
-### 📫 Connect
+### 📫 Connect With Me
 
-- LinkedIn: [Aditya](https://www.linkedin.com/in/aditya-891555332/)
+- **Portfolio:** [aditya962906.github.io/developer-portfolio](https://aditya962906.github.io/developer-portfolio/)
+- **LinkedIn:** [Aditya](https://www.linkedin.com/in/aditya-891555332/)
